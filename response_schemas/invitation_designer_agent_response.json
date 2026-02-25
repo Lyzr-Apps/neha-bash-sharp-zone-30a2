@@ -1,0 +1,26 @@
+{
+  "agent_name": "Invitation Designer Agent",
+  "agent_id": "699ec8f3dd80cdb173d3dd90",
+  "description": "Generates a fun, colorful, and celebratory birthday invitation image based on provided event details (celebrant name, date, time, venue, special notes). Creates visually appealing, office-appropriate party invitation artwork.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "invitation_description": "string",
+    "design_elements": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "invitation_description": "A description of the generated invitation design",
+    "design_elements": "Key design elements used in the invitation",
+    "message": "A friendly message about the generated invitation"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

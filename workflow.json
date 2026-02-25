@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Event Details", "nodeCategory": "input"},
+    {"id": "invitation_agent", "type": "Agent", "label": "Invitation Designer Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Invitation Image", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "invitation_agent"},
+    {"source": "invitation_agent", "target": "output_node"}
+  ]
+}

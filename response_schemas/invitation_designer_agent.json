@@ -1,0 +1,14 @@
+{
+  "agent_name": "Invitation Designer Agent",
+  "agent_id": "699ec8f3dd80cdb173d3dd90",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "module_outputs_type": "image",
+  "schema": {
+    "invitation_description": "string",
+    "design_elements": "string",
+    "message": "string"
+  },
+  "notes": "Image output is in module_outputs.artifact_files at the TOP level of the response (result.module_outputs), NOT inside result.response"
+}
